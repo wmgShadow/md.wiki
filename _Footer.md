@@ -17,8 +17,7 @@
         |  –  store  VUEX状态管理
         |  –  utils  工具包
         |  –  const  域名常亮配置
-        |  –  robots.txt 搜索引擎蜘蛛限制配置文件
-        |  –  favicon.ico  系统icon图标
+    
 
 #  基本规范  
 #####   文件夹 | 局部变量 | 类名 采用Camel-Case（驼峰式）命名；
