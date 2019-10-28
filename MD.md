@@ -3,7 +3,7 @@ Welcome to the md wiki!
 
 ### react 
 
-![markdown](http://chuantu.xyz/t6/702/1571733853x3703728804.jpg "markdown")
+![](https://user-gold-cdn.xitu.io/2019/10/28/16e108a0da00cad4?w=600&h=280&f=jpeg&s=12481)
 
 ######  React 起源于 Facebook 的内部项目，因为该公司对市场上所有 JavaScript MVC 框架，都不满意，就决定自己写一套，用来架设 Instagram 的网站。做出来以后，发现这套东西很好用，就在2013年5月开源了。由于 React 的设计思想极其独特，属于革命性创新，性能出众，代码逻辑却非常简单。所以，越来越多的人开始关注和使用，认为它可能是将来 Web 开发的主流工具。适用于相对大中型项目
 
@@ -16,7 +16,7 @@ Welcome to the md wiki!
 * 6.单向响应的数据流 − React 实现了单向响应的数据流，从而减少了重复代码，这也是它为什么比传统数据绑定更简单。
 
 ### vue
-![markdown](http://chuantu.xyz/t6/702/1571733932x3703728804.jpg "markdown")
+![](https://user-gold-cdn.xitu.io/2019/10/28/16e108970a2aafe2?w=900&h=396&f=jpeg&s=6241)
 ###### 是一套用于构建用户界面的渐进式框架。与其它大型框架不同的是，Vue 被设计为可以自底向上逐层应用。Vue 的核心库只关注视图层，不仅易于上手，还便于与第三方库或既有项目整合。另一方面，当与现代化的工具链以及各种支持类库结合使用时，Vue 也完全能够为复杂的单页应用提供驱动。适用于中小型项目
 
 ##### vue特点
@@ -38,11 +38,6 @@ Welcome to the md wiki!
 
     ![](https://user-gold-cdn.xitu.io/2019/10/28/16e10859ea05bd12?w=417&h=912&f=png&s=209875)
 
-   相对来说，Element比Ant Design Vue在Table上的功能稍微比较多，我比较建议使用vue+elenmentUI
 
-
-
-
-
-相比较react的技术优势在于高阶函数的应用，而VUE胜在轻量并且开发成本低，当然技术都是服务产品的，应该通过产品需求去选择技术，经过分析我们现有需求和目前项目复杂程度，我们的项目相对较小，可通过vue+elementUI实现大部分功能，所谓决定前段技术框架选用VUE。
+相比较react的技术优势在于高阶函数的应用，而VUE胜在轻量并且开发成本低，当然技术都是服务产品的，应该通过产品需求去选择技术，经过分析我们现有需求和目前项目复杂程度，我们的项目相对较小，Element比Ant Design Vue在Table上的功能稍微比较多，可通过vue+elementUI实现大部分功能，所以决定前段技术框架选用VUE。
 
