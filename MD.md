@@ -29,5 +29,10 @@ Welcome to the md wiki!
 * 3.对开发友好
     - 降低开发成本
 
+   在UI组件方面无疑elementUI对vue支持度较高，Ant Design 对react更友好。所以对于UI组件做了对比调研：
+   其中，Form，Table，Select，AutoComplete，Tree，DatePicker是我认为的一个组件库的核心组件。
+   而两个组件库在这几个组件上的实现，都是有比较多差异的，这里，我主要列举Table的差异分析
+    ![](https://user-gold-cdn.xitu.io/2019/10/28/16e107f551708b07?w=418&h=717&f=png&s=139448)
+
 相比较react的技术优势在于高阶函数的应用，而VUE胜在轻量并且开发成本低，当然技术都是服务产品的，应该通过产品需求去选择技术，经过分析我们现有需求和目前项目复杂程度，我们的项目相对较小，可通过vue+elementUI实现大部分功能，所谓决定前段技术框架选用VUE。
 
