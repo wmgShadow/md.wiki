@@ -36,7 +36,7 @@ Welcome to the md wiki!
 
     ![](https://user-gold-cdn.xitu.io/2019/10/28/16e107f551708b07?w=418&h=717&f=png&s=139448)
 
-     ![](https://user-gold-cdn.xitu.io/2019/10/28/16e 
+    ![](https://user-gold-cdn.xitu.io/2019/10/28/16e10859ea05bd12?w=417&h=912&f=png&s=209875)
 
    相对来说，Element比Ant Design Vue在Table上的功能稍微比较多，我比较建议使用vue+elenmentUI
 
